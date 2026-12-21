@@ -18,7 +18,7 @@ A dark, futuristic product experience shaped around precision, motion and intell
   <img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061018" alt="Open live AUREL website"/>
 </a>
 &nbsp;
-<a href="https://github.com/Drash011/AUREL-Watch-Website">
+<a href="https://github.com/riyankavaghasiya01-rgb/AUREL-Watch-Website">
   <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-0B1720?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore repository"/>
 </a>
 
@@ -151,7 +151,7 @@ The project includes animation tooling for building a more immersive experience:
 ### 1 — Clone the repository
 
 ```bash
-git clone https://github.com/Drash011/AUREL-Watch-Website.git
+git clone https://github.com/riyankavaghasiya01-rgb/AUREL-Watch-Website
 ```
 
 ### 2 — Enter the project folder
@@ -225,7 +225,7 @@ AUREL is a React + Vite application and can be deployed to a static hosting plat
 
 1. Push the latest project changes to GitHub.
 2. Open [Vercel](https://vercel.com/).
-3. Import `Drash011/AUREL-Watch-Website`.
+3. Import `https://github.com/riyankavaghasiya01-rgb/AUREL-Watch-Website`.
 4. Select **Vite** as the framework preset.
 5. Set the build command to `npm run build`.
 6. Set the output directory to `dist`.
@@ -259,7 +259,7 @@ When extending or deploying the experience, keep these principles in mind:
   <img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-00D9FF?style=for-the-badge&logo=vercel&logoColor=061018" alt="Visit live AUREL website"/>
 </a>
 &nbsp;
-<a href="https://github.com/Drash011/AUREL-Watch-Website">
+<a href="https://github.com/riyankavaghasiya01-rgb/AUREL-Watch-Website">
   <img src="https://img.shields.io/badge/GITHUB-EXPLORE_AUREL-111820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository"/>
 </a>
 
